@@ -1,0 +1,63 @@
+# ── Virtual environment ────────────────────────────────────────────────────────
+venv/
+env/
+.env/
+.venv/
+
+# ── Generated data files (recreated by generate_data.py) ──────────────────────
+data/customers_master.csv
+data/customers_enriched.csv
+data/customers_with_predictions.csv
+data/monthly_snapshots.csv
+data/monthly_trend.csv
+data/analytics_output.json
+
+# ── Trained ML model files (recreated by churn_model.py) ──────────────────────
+models/best_model.pkl
+models/model_metrics.json
+models/feature_importance.json
+
+# ── Python cache ───────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Jupyter Notebook checkpoints ──────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── OS files ───────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+Thumbs.db
+desktop.ini
+
+# ── IDE / editor files ─────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── Environment variables ──────────────────────────────────────────────────────
+.env
+.env.local
+*.env
+
+# ── Streamlit cache ────────────────────────────────────────────────────────────
+.streamlit/
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Pytest / coverage ─────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Distribution / packaging ──────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/

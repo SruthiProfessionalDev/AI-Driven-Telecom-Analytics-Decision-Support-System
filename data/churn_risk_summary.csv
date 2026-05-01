@@ -1,0 +1,4 @@
+risk_band,count,avg_revenue,total_revenue,avg_complaints,churned_count
+Low Risk,1143,2316.77,2648063.43,0.34,189
+Medium Risk,824,1394.27,1148881.13,1.25,275
+High Risk,33,1164.95,38443.27,2.94,22
